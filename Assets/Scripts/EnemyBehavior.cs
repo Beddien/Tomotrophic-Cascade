@@ -5,6 +5,8 @@ using UnityEngine.UI;
 
 public class EnemyBehavior : MonoBehaviour
 {
+	public AudioSource audioSource;
+	public AudioClip squeal;
 	//I first start getting the transform (position) of my player
     public Transform target;
         //Then I set up the speed of the enemy, that I can edit later
@@ -21,12 +23,28 @@ public class EnemyBehavior : MonoBehaviour
 	public Image healthbar;
 	
     
-void OnTriggerStay(Collider collision){
-	  	if (collision.gameObject.CompareTag("Player")) isChasing = true;
+	void OnTriggerStay(Collider collision){
+		if (collision.gameObject.CompareTag("Player")) {
+			isChasing = true;
+
+
+
+			// TEMP - ASSIGN TO AN ANIMATION WHEN IMPLEMENTED
+			if (Random.Range(0, 1000) == 0)
+			{
+				PlaySqueal();
+			}
+				
+		}
 
 	}
+	void PlaySqueal()
+	{
+		audioSource.PlayOneShot(squeal);
+				
+	}
 
-void OnCollisionEnter(Collision collision)
+	void OnCollisionEnter(Collision collision)
     {
         if (collision.gameObject.CompareTag("Tomotroph"))
 		{

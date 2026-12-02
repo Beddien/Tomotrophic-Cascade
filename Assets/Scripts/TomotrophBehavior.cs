@@ -1,10 +1,14 @@
 using System.Threading;
 using UnityEngine;
+using UnityEngine.Rendering.Universal;
 using UnityEngine.UI;
 
 public class TomotrophBehavior : MonoBehaviour
 {
     public GameObject followRegion;
+    public AudioSource audioSource;
+    public AudioClip squeak1;
+    public AudioClip squeak2;
     private Transform currentTarget;
     public float searchRadius = 6.0f;
     public float workDistance = 0.5f;
@@ -234,6 +238,20 @@ public class TomotrophBehavior : MonoBehaviour
 
     public void Throw(Vector3 targetPosition)
     {
+        AudioClip squeak;
+        if (Random.Range(0,2) == 0)
+        {
+            squeak = squeak1;
+            Debug.Log("squeak1");
+        }
+        else
+        {
+            squeak = squeak2;
+            Debug.Log("squeak2");
+        }
+        audioSource.PlayOneShot(squeak);
+
+
         isThrown = true;
         isFollowing = false;
         isActive = false;

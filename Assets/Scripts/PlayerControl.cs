@@ -74,7 +74,7 @@ public class PlayerControl : MonoBehaviour
             TomotrophManager.RecallAll(transform.position);
         }
         
-    if (Input.GetKeyDown(KeyCode.LeftShift))
+    if (Input.GetKeyDown(KeyCode.LeftShift) || Input.GetKeyDown(KeyCode.RightShift))
         {
             if (cameraState == 2)
             {
@@ -88,8 +88,9 @@ public class PlayerControl : MonoBehaviour
             }
             else if (cameraState == 0)
             {
-                // Bug where this doesn't activate the first time it is pressed
-                cameraState++;
+                
+                cameraState++; // ||||||
+                // Bug where this \/\/\/ doesn't activate the first time it is pressed
                 mainCamera.transform.position = transform.position + new Vector3(0.08f, 3.94f, -7.46f);
             }
         }
