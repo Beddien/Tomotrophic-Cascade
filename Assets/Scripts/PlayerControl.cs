@@ -94,6 +94,20 @@ public class PlayerControl : MonoBehaviour
                 mainCamera.transform.position = transform.position + new Vector3(0.08f, 3.94f, -7.46f);
             }
         }
+    if (Input.GetKeyDown(KeyCode.Space)){
+        
+            if (speed == 5.0)
+            {
+                speed = 7.5f;
+            }
+            else if (speed == 7.5)
+            {
+                speed = 5;
+            }
+                
+        }
+        
+
     }
 
     void OnTriggerEnter(Collider other)
