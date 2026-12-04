@@ -21,8 +21,16 @@ public class PauseMenu : MonoBehaviour
         Time.timeScale = 1;
     }
     
-    void ToMenu()
+    public void ToMenu()
     {
+        pauseScreen.SetActive(false);
+        Time.timeScale = 1;
         UnityEngine.SceneManagement.SceneManager.LoadScene("Menu");
+    }
+
+    public void ToGame()
+    {
+
+        UnityEngine.SceneManagement.SceneManager.LoadScene("Level");
     }
 }
