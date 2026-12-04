@@ -10,7 +10,8 @@ public class FruitData : MonoBehaviour
     public int currentTomotrophs = 0;
     public TextMeshProUGUI requirementText;
     public Rigidbody rb;
-    public String fruitCode;
+    // public String fruitCode;
+    public int fruitValue = 0;
     [SerializeField] private float minScale = 0f;
     [SerializeField] private float maxScale = 0.07f;
 
@@ -23,7 +24,7 @@ public class FruitData : MonoBehaviour
     {
         if (currentTomotrophs >= pickupRequirement)
         {
-            InventoryManager.collectedFruits.Add(fruitCode);
+            InventoryManager.fruitsCollected+= fruitValue;
             Destroy(gameObject);
         }
 

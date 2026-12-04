@@ -181,7 +181,7 @@ MonoBehaviour:
   currentTomotrophs: 0
   requirementText: {fileID: 4928194357920774036}
   rb: {fileID: 8604256407638621992}
-  fruitCode: Apple
+  fruitValue: 1
   minScale: 0.05
   maxScale: 0.07
 --- !u!1 &6490586246652005282
