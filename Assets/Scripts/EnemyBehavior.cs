@@ -21,6 +21,7 @@ public class EnemyBehavior : MonoBehaviour
 	private bool isChasing = false;
 	private readonly List<GameObject> inRange = new List<GameObject>();
 	public Image healthbar;
+	public Slider hogFreq;
 	
     
 	void OnTriggerStay(Collider collision){
@@ -28,9 +29,8 @@ public class EnemyBehavior : MonoBehaviour
 			isChasing = true;
 
 
-
 			// TEMP - ASSIGN TO AN ANIMATION WHEN IMPLEMENTED
-			if (Random.Range(0, 1000) == 0)
+			if (Random.Range(0f, 5 * (1 - hogFreq.value)) <= 0.01f)
 			{
 				PlaySqueal();
 			}

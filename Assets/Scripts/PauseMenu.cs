@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class PauseMenu : MonoBehaviour
 {
@@ -6,6 +7,7 @@ public class PauseMenu : MonoBehaviour
 
     // Update is called once per frame
     public GameObject pauseScreen;
+    public Slider hogSlider;
     void Update()
     {
         if (Input.GetKeyDown(KeyCode.Escape))
@@ -32,5 +34,10 @@ public class PauseMenu : MonoBehaviour
     {
 
         UnityEngine.SceneManagement.SceneManager.LoadScene("Level");
+    }
+
+    public void Settings()
+    {
+        
     }
 }
