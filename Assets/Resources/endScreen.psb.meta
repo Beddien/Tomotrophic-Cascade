@@ -97,50 +97,6 @@ ScriptedImporter:
     spritePosition: {x: 0, y: 0}
   multiSpriteImportData: []
   layeredSpriteImportData:
-  - name: Layer 2
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    customData: 
-    rect:
-      serializedVersion: 2
-      x: 1036
-      y: 4
-      width: 310
-      height: 867
-    spriteID: dfd624fafb3394cbba0b247f1844748d
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1036, y: 4}
-    spritePosition: {x: 181, y: 123}
-  - name: Layer 1
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    customData: 
-    rect:
-      serializedVersion: 2
-      x: 1354
-      y: 4
-      width: 334
-      height: 77
-    spriteID: 2ddfb59d81e2746d1816c7240828ec7e
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1354, y: 4}
-    spritePosition: {x: 188, y: 774}
   - name: Background
     originalName: 
     pivot: {x: 0.5, y: 0.5}
@@ -153,7 +109,7 @@ ScriptedImporter:
       y: 4
       width: 1024
       height: 1024
-    spriteID: 0d75e452d5eb4429fa26fe6f6e05b4d0
+    spriteID: 8bdadf4c240a74588873a2deae8b5630
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -194,32 +150,12 @@ ScriptedImporter:
   resliceFromLayer: 0
   pSDLayerImportSetting: []
   psdLayers:
-  - name: Layer 2
-    spriteName: Layer 2
-    isGroup: 0
-    parentIndex: -1
-    spriteID: dfd624fafb3394cbba0b247f1844748d
-    layerID: 4
-    mosaicPosition: {x: 1036, y: 4}
-    flatten: 0
-    isImported: 1
-    isVisible: 1
-  - name: Layer 1
-    spriteName: Layer 1
-    isGroup: 0
-    parentIndex: -1
-    spriteID: 2ddfb59d81e2746d1816c7240828ec7e
-    layerID: 3
-    mosaicPosition: {x: 1354, y: 4}
-    flatten: 0
-    isImported: 1
-    isVisible: 1
   - name: Background
     spriteName: Background
     isGroup: 0
     parentIndex: -1
-    spriteID: 0d75e452d5eb4429fa26fe6f6e05b4d0
-    layerID: 1
+    spriteID: 8bdadf4c240a74588873a2deae8b5630
+    layerID: 0
     mosaicPosition: {x: 4, y: 4}
     flatten: 0
     isImported: 1
