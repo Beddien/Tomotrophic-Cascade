@@ -175,7 +175,7 @@ public class TomotrophBehavior : MonoBehaviour
             ? pos.normalized * speed
             : pos / Time.fixedDeltaTime;
 
-        rb.linearVelocity = new Vector3(desired.x, rb.linearVelocity.y, desired.z);
+        rb.linearVelocity = new Vector3(desired.x, 0f, desired.z);
         spriteRenderer.flipX = rb.linearVelocity.x > 0f;
 
     }
