@@ -13,6 +13,7 @@ public class PlayerControl : MonoBehaviour
     public int aimRadius = 100;
     public Camera mainCamera;
     public int cameraState = 0;
+    public GameObject endScreen;
 
     // Update is called once per frame
     void Update()
@@ -116,5 +117,16 @@ public class PlayerControl : MonoBehaviour
         {
             Physics.IgnoreCollision(GetComponent<CapsuleCollider>(), other, true);
         }
+
+        if (other.gameObject.CompareTag("End"))
+        {
+            EndTheGame();
+        }
+    }
+
+    void EndTheGame()
+    {
+        endScreen.SetActive(true);
+        Time.timeScale = 0;
     }
 }
