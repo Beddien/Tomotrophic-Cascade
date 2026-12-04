@@ -142,7 +142,7 @@ GameObject:
   - component: {fileID: 1102460378523026838}
   - component: {fileID: 6489705678706783030}
   - component: {fileID: 2760699065457146374}
-  - component: {fileID: 7058114579993216898}
+  - component: {fileID: 3248127912781940808}
   m_Layer: 2
   m_Name: Enemy
   m_TagString: Enemy
@@ -261,7 +261,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &7058114579993216898
+--- !u!114 &3248127912781940808
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -382,7 +382,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &8508538747595052327
 RectTransform:
   m_ObjectHideFlags: 0
@@ -435,9 +435,9 @@ MonoBehaviour:
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
-  m_FillAmount: 1
+  m_FillAmount: 0.07
   m_FillClockwise: 0
-  m_FillOrigin: 2
+  m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
 --- !u!1 &7604718302083547772
