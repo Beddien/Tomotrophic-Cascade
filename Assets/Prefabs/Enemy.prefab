@@ -219,6 +219,8 @@ MonoBehaviour:
   maxHealth: 15
   healthbar: {fileID: 6655214615463936303}
   hogFreq: {fileID: 0}
+  spriteRenderer: {fileID: 6016375597078193828}
+  animator: {fileID: 7421610263270209457}
 --- !u!135 &6489705678706783030
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -283,6 +285,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7550324686420735028}
   - component: {fileID: 6016375597078193828}
+  - component: {fileID: 7421610263270209457}
   m_Layer: 0
   m_Name: idle
   m_TagString: Untagged
@@ -365,6 +368,28 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!95 &7421610263270209457
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5058577971152089874}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: f0fc7aaa4d36e48d1a6d7344d8fb61d5, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &5874631939763247802
 GameObject:
   m_ObjectHideFlags: 0

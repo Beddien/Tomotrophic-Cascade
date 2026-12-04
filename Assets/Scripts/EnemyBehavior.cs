@@ -23,15 +23,15 @@ public class EnemyBehavior : MonoBehaviour
 	public Image healthbar;
 	public Slider hogFreq;
 
-	//public SpriteRenderer spriteRenderer;
-	//public Animator animator;
+	public SpriteRenderer spriteRenderer;
+	public Animator animator;
 
 	
     
 	void OnTriggerStay(Collider collision){
 		if (collision.gameObject.CompareTag("Player")) {
 			isChasing = true;
-			//spriteRenderer.flipX = rb.linearVelocity.x > 0f;
+			spriteRenderer.flipX = rb.linearVelocity.x > 0f;
 
 
 			// TEMP - ASSIGN TO AN ANIMATION WHEN IMPLEMENTED
