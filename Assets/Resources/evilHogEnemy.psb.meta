@@ -97,7 +97,7 @@ ScriptedImporter:
     spritePosition: {x: 0, y: 0}
   multiSpriteImportData: []
   layeredSpriteImportData:
-  - name: Layer 3
+  - name: idle
     originalName: 
     pivot: {x: 0.5, y: 0.5}
     alignment: 0
@@ -119,7 +119,7 @@ ScriptedImporter:
     tessellationDetail: 0
     uvTransform: {x: 1036, y: 689}
     spritePosition: {x: 91, y: 37}
-  - name: Layer 2
+  - name: walk2
     originalName: 
     pivot: {x: 0.5, y: 0.5}
     alignment: 0
@@ -141,7 +141,7 @@ ScriptedImporter:
     tessellationDetail: 0
     uvTransform: {x: 4, y: 1036}
     spritePosition: {x: 5, y: 15}
-  - name: Layer 1
+  - name: walk1
     originalName: 
     pivot: {x: 0.5, y: 0.5}
     alignment: 0
@@ -216,8 +216,8 @@ ScriptedImporter:
   resliceFromLayer: 0
   pSDLayerImportSetting: []
   psdLayers:
-  - name: Layer 3
-    spriteName: Layer 3
+  - name: idle
+    spriteName: idle
     isGroup: 0
     parentIndex: -1
     spriteID: bc6b08efa8e9a4de6a0e2b5d3c0ff657
@@ -226,8 +226,8 @@ ScriptedImporter:
     flatten: 0
     isImported: 1
     isVisible: 1
-  - name: Layer 2
-    spriteName: Layer 2
+  - name: walk2
+    spriteName: walk2
     isGroup: 0
     parentIndex: -1
     spriteID: df8fa317fa4644f909133a314584ca65
@@ -236,8 +236,8 @@ ScriptedImporter:
     flatten: 0
     isImported: 1
     isVisible: 1
-  - name: Layer 1
-    spriteName: Layer 1
+  - name: walk1
+    spriteName: walk1
     isGroup: 0
     parentIndex: -1
     spriteID: b2ee3e5125b1442a8a12aec9f570a4d2
