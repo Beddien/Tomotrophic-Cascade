@@ -1,4 +1,5 @@
 using System.Threading;
+using Unity.Mathematics;
 using UnityEngine;
 using UnityEngine.Rendering.Universal;
 using UnityEngine.UI;
@@ -175,7 +176,7 @@ public class TomotrophBehavior : MonoBehaviour
             ? pos.normalized * speed
             : pos / Time.fixedDeltaTime;
 
-        rb.linearVelocity = new Vector3(desired.x, 0f, desired.z);
+        rb.linearVelocity = new Vector3(desired.x, math.min(0f, rb.linearVelocity.y), desired.z);
         spriteRenderer.flipX = rb.linearVelocity.x > 0f;
 
     }
@@ -231,15 +232,15 @@ public class TomotrophBehavior : MonoBehaviour
     */
     Vector3 RandomFollowingPosition(Vector3 center, Vector3 extents)
     {
-        float randomX = Random.Range(-extents.x, extents.x);
-        float randomZ = Random.Range(-extents.z, extents.z);
+        float randomX = UnityEngine.Random.Range(-extents.x, extents.x);
+        float randomZ = UnityEngine.Random.Range(-extents.z, extents.z);
         return center + new Vector3(randomX, 0, randomZ);
     }
 
     public void Throw(Vector3 targetPosition)
     {
         AudioClip squeak;
-        if (Random.Range(0,2) == 0)
+        if (UnityEngine.Random.Range(0,2) == 0)
         {
             squeak = squeak1;
             Debug.Log("squeak1");
