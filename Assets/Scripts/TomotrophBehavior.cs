@@ -184,6 +184,7 @@ public class TomotrophBehavior : MonoBehaviour
     void Freeze()
     {
         rb.linearVelocity = new Vector3(0f, rb.linearVelocity.y, 0f);
+        animator.SetFloat("Speed",0f);
     }
     /*
     This OnTriggerEnter is used to determine what the area tomotrophs should navigate to is
