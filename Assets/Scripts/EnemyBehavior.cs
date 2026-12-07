@@ -31,6 +31,7 @@ public class EnemyBehavior : MonoBehaviour
 	void OnTriggerStay(Collider collision){
 		if (collision.gameObject.CompareTag("Player")) {
 			isChasing = true;
+			animator.SetFloat("Speed",1f);
 			spriteRenderer.flipX = rb.linearVelocity.x > 0f;
 
 
@@ -116,12 +117,14 @@ public class EnemyBehavior : MonoBehaviour
 			{
 				pos.Normalize();
 				rb.linearVelocity = new Vector3 (pos.x * speed, rb.linearVelocity.y, pos.z * speed);
+				animator.SetFloat("Speed",1f);
 
 			}
 		}
 		else
 		{
 			rb.linearVelocity = new Vector3(0f, rb.linearVelocity.y, 0f);
+			animator.SetFloat("Speed",0f);
 		}
 
 		isChasing = false;
