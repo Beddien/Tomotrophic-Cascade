@@ -26,6 +26,7 @@ public class PauseMenu : MonoBehaviour
     public void ToMenu()
     {
         pauseScreen.SetActive(false);
+        InventoryManager.fruitsCollected = 0;
         Time.timeScale = 1;
         UnityEngine.SceneManagement.SceneManager.LoadScene("Menu");
     }
