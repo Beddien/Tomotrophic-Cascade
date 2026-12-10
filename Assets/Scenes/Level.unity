@@ -16490,6 +16490,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3626147213943648329, guid: b9a30064c402e4b798c629eaaefc3ec1, type: 3}
+      propertyPath: aimRadius
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626147213943648329, guid: b9a30064c402e4b798c629eaaefc3ec1, type: 3}
       propertyPath: endScreen
       value: 
       objectReference: {fileID: 471658245}
